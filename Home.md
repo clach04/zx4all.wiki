@@ -2,7 +2,7 @@ Home page http://chui.dcemu.co.uk/zx4all.html
 
 Features
 
-![http://zx4all.googlecode.com/svn/wiki/screenshots/screenshot_zx4all_main_menu.png](http://zx4all.googlecode.com/svn/wiki/screenshots/screenshot_zx4all_main_menu.png)
+![screenshots/screenshot_zx4all_main_menu.png](screenshots/screenshot_zx4all_main_menu.png)
 
   * ZX-Spectrum 48K, Plus/64K, 128K, Plus2 and Plus3 models.
   * (Optional) Assembler RACE/FACE Z80 core.
