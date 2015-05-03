@@ -14,6 +14,6 @@ Features
   * Virtual keyboard and virtual tape
   * Under PAL Dreamcast option to select 60-50Hz.
 
-![http://zx4all.googlecode.com/svn/wiki/screenshots/screenshot_zx4all_emu_vkbd.png](http://zx4all.googlecode.com/svn/wiki/screenshots/screenshot_zx4all_emu_vkbd.png)
+![screenshots/screenshot_zx4all_emu_vkbd.png](screenshots/screenshot_zx4all_emu_vkbd.png)
 
 More [ScreenShots](ScreenShots.md)
