@@ -2,7 +2,7 @@ Home page http://chui.dcemu.co.uk/zx4all.html
 
 Features
 
-![screenshots/screenshot_zx4all_main_menu.png](screenshots/screenshot_zx4all_main_menu.png)
+![https://raw.githubusercontent.com/wiki/clach04/zx4all/screenshots/screenshot_zx4all_main_menu.png](https://raw.githubusercontent.com/wiki/clach04/zx4all/screenshots/screenshot_zx4all_main_menu.png)
 
   * ZX-Spectrum 48K, Plus/64K, 128K, Plus2 and Plus3 models.
   * (Optional) Assembler RACE/FACE Z80 core.
@@ -14,6 +14,6 @@ Features
   * Virtual keyboard and virtual tape
   * Under PAL Dreamcast option to select 60-50Hz.
 
-![screenshots/screenshot_zx4all_emu_vkbd.png](screenshots/screenshot_zx4all_emu_vkbd.png)
+![https://raw.githubusercontent.com/wiki/clach04/zx4all/screenshots/screenshot_zx4all_emu_vkbd.png](https://raw.githubusercontent.com/wiki/clach04/zx4all/screenshots/screenshot_zx4all_emu_vkbd.png)
 
 More [ScreenShots](ScreenShots.md)
