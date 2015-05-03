@@ -16,4 +16,4 @@ Features
 
 ![https://raw.githubusercontent.com/wiki/clach04/zx4all/screenshots/screenshot_zx4all_emu_vkbd.png](https://raw.githubusercontent.com/wiki/clach04/zx4all/screenshots/screenshot_zx4all_emu_vkbd.png)
 
-More [ScreenShots](ScreenShots.md)
+More [ScreenShots](ScreenShots)
